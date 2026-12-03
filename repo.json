@@ -1,0 +1,8 @@
+{
+  "name": "Pixeldrain Repo",
+  "id": "com.admin9526.pixeldrain.repo",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/ADMIN9526/Pixeldrain-New/main/plugins.json"
+  ]
+}
